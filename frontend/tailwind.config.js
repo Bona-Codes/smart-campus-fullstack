@@ -1,0 +1,1 @@
+export default { darkMode:'class', content:['./index.html','./src/**/*.{js,jsx}'], theme:{extend:{colors:{navy:'#0B1F4D',royal:'#2446C7',teal:'#0F9D8A',space:'#060B1C',violet:'#7C5CFF',cyan:'#22D3EE'},fontFamily:{sans:['Manrope','system-ui'],display:['Sora','system-ui']}}} }
